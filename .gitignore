@@ -1,0 +1,9 @@
+target/
+.bloop/
+.metals/
+.bsp/
+metals.sbt
+data/
+*.class
+*.log
+.playwright-cli/

@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(GRANITE_STUDIO_PORT=8095 GRANITE_STUDIO_DATA_DIR=/tmp/granite-css-check nohup sbt studioBackend/run)",
+      "Bash(echo \"pid $!\")",
+      "Bash(curl -sf http://localhost:8095/)",
+      "Bash(break)",
+      "Bash(curl -s http://localhost:8095/)",
+      "Bash(node css-check.mjs)",
+      "Bash(node screenshot.mjs)",
+      "Bash(kill 326811)",
+      "Bash(rm -rf /tmp/granite-css-check /tmp/granite-css-check.log)",
+      "Bash(rm -f /tmp/claude-1000/-home-patrick-GRANITE/1a7d1392-5854-406d-8b15-2db05416cd4c/scratchpad/*.png /tmp/claude-1000/-home-patrick-GRANITE/1a7d1392-5854-406d-8b15-2db05416cd4c/scratchpad/*.mjs *)",
+      "Bash(curl -s -m 3 http://localhost:8088/)",
+      "Bash(echo \"---exit: $?\")",
+      "Bash(curl -s http://localhost:8088/main.js)",
+      "Bash(curl -s http://localhost:8088/api/sds/workspace)",
+      "Bash(node check8088.mjs)"
+    ],
+    "additionalDirectories": [
+      "/tmp/claude-1000/-home-patrick-GRANITE/1a7d1392-5854-406d-8b15-2db05416cd4c/scratchpad"
+    ]
+  }
+}
